@@ -31,3 +31,5 @@ Ví dụ: 2026-12-10,Chi,Ăn uống,45000,Tiền mặt,Phở bò,Quán phở Th�
 
 ## Dữ liệu
 Lưu tự động tại `%AppData%\QuanLyChiTieu\data.json` (sao chép file này để sao lưu).
+
+Code sửa dụng : C# - Csharp | Được viết bằng AI
